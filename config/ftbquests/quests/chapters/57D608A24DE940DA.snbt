@@ -42,13 +42,6 @@
 					dimension: "minecraft:the_nether"
 				}
 			]
-			rewards: [{
-				id: "3B55F3FC7DFDDCD6"
-				type: "command"
-				auto: "invisible"
-				command: "/gamestage add @a nether false"
-				player_command: false
-			}]
 		}
 		{
 			title: "{er.57d608a24de940da.quests1.title}"
@@ -697,7 +690,7 @@
 					type: "command"
 					team_reward: true
 					auto: "invisible"
-					command: "/gamestage add @a end false"
+					command: "/gamestage add @p end false"
 					player_command: false
 				}
 				{
@@ -705,7 +698,7 @@
 					type: "command"
 					team_reward: true
 					auto: "invisible"
-					command: "/gamestage add @a end_dim false"
+					command: "/gamestage add @p end_dim false"
 					player_command: false
 				}
 			]

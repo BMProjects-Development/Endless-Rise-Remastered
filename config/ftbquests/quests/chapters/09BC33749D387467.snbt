@@ -1236,7 +1236,7 @@
 				type: "command"
 				team_reward: false
 				auto: "disabled"
-				command: "/gamestage add @a copper_age false"
+				command: "/gamestage add @p copper_age false"
 				player_command: false
 			}]
 		}
@@ -1262,7 +1262,7 @@
 				type: "command"
 				team_reward: false
 				auto: "disabled"
-				command: "/gamestage add @a iron_age false"
+				command: "/gamestage add @p iron_age false"
 				player_command: false
 			}]
 		}
@@ -1287,7 +1287,7 @@
 				id: "09D4D7E0CE9AB922"
 				type: "command"
 				auto: "disabled"
-				command: "/gamestage add @a primitive false"
+				command: "/gamestage add @p primitive false"
 				player_command: false
 			}]
 		}

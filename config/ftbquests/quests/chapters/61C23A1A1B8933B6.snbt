@@ -1084,7 +1084,7 @@
 				id: "57A8E3542870821B"
 				type: "command"
 				auto: "disabled"
-				command: "/gamestage add @a gold_age false"
+				command: "/gamestage add @p gold_age false"
 				player_command: false
 			}]
 		}
@@ -1110,7 +1110,7 @@
 				type: "command"
 				team_reward: true
 				auto: "invisible"
-				command: "/gamestage add @a diamond_age false"
+				command: "/gamestage add @p diamond_age false"
 				player_command: false
 			}]
 		}
@@ -1169,7 +1169,7 @@
 				id: "4ED06E0C66D2B4A5"
 				type: "command"
 				auto: "disabled"
-				command: "/gamestage add @a create false"
+				command: "/gamestage add @p create false"
 				player_command: false
 			}]
 		}
@@ -1198,14 +1198,14 @@
 					id: "071ECEA7C6822252"
 					type: "command"
 					auto: "disabled"
-					command: "/gamestage add @a nether_dim false"
+					command: "/gamestage add @p nether_dim false"
 					player_command: false
 				}
 				{
 					id: "6E30670191C80095"
 					type: "command"
 					auto: "disabled"
-					command: "/gamestage add @a nether false"
+					command: "/gamestage add @p nether false"
 					player_command: false
 				}
 			]
@@ -1329,7 +1329,7 @@
 				type: "command"
 				team_reward: false
 				auto: "disabled"
-				command: "/gamestage add @a immersiveengineering false"
+				command: "/gamestage add @p immersiveengineering false"
 				player_command: false
 			}]
 		}
@@ -1355,14 +1355,14 @@
 					id: "24ABAF776576A123"
 					type: "command"
 					auto: "disabled"
-					command: "/gamestage add @a atum false"
+					command: "/gamestage add @p atum false"
 					player_command: false
 				}
 				{
 					id: "592B78EF953D7E93"
 					type: "command"
 					auto: "disabled"
-					command: "/gamestage add @a atum_dim false"
+					command: "/gamestage add @p atum_dim false"
 					player_command: false
 				}
 			]
@@ -1485,14 +1485,14 @@
 					id: "5DF5450A367CBD25"
 					type: "command"
 					auto: "disabled"
-					command: "/gamestage add @a materialis false"
+					command: "/gamestage add @p materialis false"
 					player_command: false
 				}
 				{
 					id: "3E2506D275CFADC0"
 					type: "command"
 					team_reward: false
-					command: "/gamestage add @a taiga false"
+					command: "/gamestage add @p taiga false"
 					player_command: false
 				}
 			]

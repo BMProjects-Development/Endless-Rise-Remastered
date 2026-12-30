@@ -29,7 +29,6 @@
 			y: 1.0d
 			hide_dependency_lines: true
 			dependencies: [
-				"2D403DC96BE005A7"
 				"6E62A29B69EC18E1"
 			]
 			hide: true
@@ -44,7 +43,7 @@
 				type: "command"
 				team_reward: false
 				auto: "disabled"
-				command: "/gamestage add @a copper_age false"
+				command: "/gamestage add @p copper_age false"
 				player_command: false
 			}]
 		}
@@ -55,7 +54,6 @@
 			y: 1.0d
 			hide_dependency_lines: true
 			dependencies: [
-				"2D403DC96BE005A7"
 				"6A29C90242D9CBC8"
 			]
 			hide: true
@@ -69,7 +67,8 @@
 				id: "6CD1FFDD9C8D8B04"
 				type: "command"
 				team_reward: false
-				command: "/gamestage add @a iron_age false"
+				auto: "disabled"
+				command: "/gamestage add @p iron_age false"
 				player_command: false
 			}]
 		}
@@ -80,7 +79,6 @@
 			y: 1.0d
 			hide_dependency_lines: true
 			dependencies: [
-				"2D403DC96BE005A7"
 				"7B854E2A39C6594B"
 			]
 			hide: true
@@ -95,7 +93,7 @@
 				type: "command"
 				team_reward: false
 				auto: "disabled"
-				command: "/gamestage add @a primitive false"
+				command: "/gamestage add @p primitive false"
 				player_command: false
 			}]
 		}
@@ -106,7 +104,6 @@
 			y: 1.0d
 			hide_dependency_lines: true
 			dependencies: [
-				"2D403DC96BE005A7"
 				"62CB3EBB76D050B3"
 			]
 			hide: true
@@ -121,7 +118,7 @@
 				type: "command"
 				team_reward: false
 				auto: "disabled"
-				command: "/gamestage add @a gold_age false"
+				command: "/gamestage add @p gold_age false"
 				player_command: false
 			}]
 		}
@@ -132,7 +129,6 @@
 			y: 2.0d
 			hide_dependency_lines: true
 			dependencies: [
-				"2D403DC96BE005A7"
 				"4064A1996ED9F59C"
 			]
 			hide: true
@@ -147,7 +143,7 @@
 				type: "command"
 				team_reward: false
 				auto: "disabled"
-				command: "/gamestage add @a diamond_age false"
+				command: "/gamestage add @p diamond_age false"
 				player_command: false
 			}]
 		}
@@ -158,7 +154,6 @@
 			y: 3.0d
 			hide_dependency_lines: true
 			dependencies: [
-				"2D403DC96BE005A7"
 				"03D444C591714C7D"
 			]
 			hide: true
@@ -173,7 +168,7 @@
 				type: "command"
 				team_reward: false
 				auto: "disabled"
-				command: "/gamestage add @a space_age false"
+				command: "/gamestage add @p space_age false"
 				player_command: false
 			}]
 		}
@@ -184,7 +179,6 @@
 			y: 2.0d
 			hide_dependency_lines: true
 			dependencies: [
-				"2D403DC96BE005A7"
 				"48217EC3294DAFC3"
 			]
 			hide: true
@@ -199,7 +193,7 @@
 				type: "command"
 				team_reward: false
 				auto: "disabled"
-				command: "/gamestage add @a create false"
+				command: "/gamestage add @p create false"
 				player_command: false
 			}]
 		}
@@ -210,7 +204,6 @@
 			y: 2.0d
 			hide_dependency_lines: true
 			dependencies: [
-				"2D403DC96BE005A7"
 				"4A69DE664E0837BE"
 			]
 			hide: true
@@ -225,7 +218,7 @@
 				type: "command"
 				team_reward: false
 				auto: "disabled"
-				command: "/gamestage add @a immersiveengineering false"
+				command: "/gamestage add @p immersiveengineering false"
 				player_command: false
 			}]
 		}
@@ -236,7 +229,6 @@
 			y: 2.0d
 			hide_dependency_lines: true
 			dependencies: [
-				"2D403DC96BE005A7"
 				"7D00063DBD18C9CF"
 			]
 			hide: true
@@ -251,7 +243,7 @@
 				type: "command"
 				team_reward: false
 				auto: "disabled"
-				command: "/gamestage add @a pneumaticcraft false"
+				command: "/gamestage add @p pneumaticcraft false"
 				player_command: false
 			}]
 		}
@@ -262,7 +254,6 @@
 			y: 2.0d
 			hide_dependency_lines: true
 			dependencies: [
-				"2D403DC96BE005A7"
 				"6B84A6F72430702F"
 			]
 			hide: true
@@ -277,7 +268,7 @@
 				type: "command"
 				team_reward: false
 				auto: "disabled"
-				command: "/gamestage add @a appliedenergistics2 false"
+				command: "/gamestage add @p appliedenergistics2 false"
 				player_command: false
 			}]
 		}
@@ -288,7 +279,6 @@
 			y: 2.0d
 			hide_dependency_lines: true
 			dependencies: [
-				"2D403DC96BE005A7"
 				"168C2024771F640D"
 			]
 			hide: true
@@ -303,7 +293,7 @@
 				type: "command"
 				team_reward: false
 				auto: "disabled"
-				command: "/gamestage add @a powah false"
+				command: "/gamestage add @p powah false"
 				player_command: false
 			}]
 		}
@@ -314,7 +304,6 @@
 			y: 2.0d
 			hide_dependency_lines: true
 			dependencies: [
-				"2D403DC96BE005A7"
 				"32741DB060A0342C"
 			]
 			hide: true
@@ -329,7 +318,7 @@
 				type: "command"
 				team_reward: false
 				auto: "disabled"
-				command: "/gamestage add @a fluxnetworks false"
+				command: "/gamestage add @p fluxnetworks false"
 				player_command: false
 			}]
 		}
@@ -340,7 +329,6 @@
 			y: 3.0d
 			hide_dependency_lines: true
 			dependencies: [
-				"2D403DC96BE005A7"
 				"53051E02987C093C"
 			]
 			hide: true
@@ -355,7 +343,7 @@
 				type: "command"
 				team_reward: false
 				auto: "disabled"
-				command: "/gamestage add @a mekanism false"
+				command: "/gamestage add @p mekanism false"
 				player_command: false
 			}]
 		}
@@ -366,7 +354,6 @@
 			y: 3.0d
 			hide_dependency_lines: true
 			dependencies: [
-				"2D403DC96BE005A7"
 				"7B4DED00639AB381"
 			]
 			hide: true
@@ -381,7 +368,7 @@
 				type: "command"
 				team_reward: false
 				auto: "disabled"
-				command: "/gamestage add @a industrialforegoing false"
+				command: "/gamestage add @p industrialforegoing false"
 				player_command: false
 			}]
 		}
@@ -392,7 +379,6 @@
 			y: 3.5d
 			hide_dependency_lines: true
 			dependencies: [
-				"2D403DC96BE005A7"
 				"39606160F4710D39"
 			]
 			hide: true
@@ -408,15 +394,15 @@
 					type: "command"
 					team_reward: false
 					auto: "disabled"
-					command: "/gamestage add @a nether false"
+					command: "/gamestage add @p nether false"
 					player_command: false
 				}
 				{
 					id: "50ACA374C441A932"
 					type: "command"
 					team_reward: false
-					auto: "enabled"
-					command: "/gamestage add @a nether_dim false"
+					auto: "disabled"
+					command: "/gamestage add @p nether_dim false"
 					player_command: false
 				}
 			]
@@ -428,7 +414,6 @@
 			y: 3.5d
 			hide_dependency_lines: true
 			dependencies: [
-				"2D403DC96BE005A7"
 				"1D93899CFFCF5589"
 			]
 			hide: true
@@ -444,7 +429,7 @@
 					type: "command"
 					team_reward: false
 					auto: "disabled"
-					command: "/gamestage add @a atum false"
+					command: "/gamestage add @p atum false"
 					player_command: false
 				}
 				{
@@ -452,7 +437,7 @@
 					type: "command"
 					team_reward: false
 					auto: "disabled"
-					command: "/gamestage add @a atum_dim false"
+					command: "/gamestage add @p atum_dim false"
 					player_command: false
 				}
 			]
@@ -464,7 +449,6 @@
 			y: 4.0d
 			hide_dependency_lines: true
 			dependencies: [
-				"2D403DC96BE005A7"
 				"0209E0BBD283D2CF"
 			]
 			hide: true
@@ -480,7 +464,7 @@
 					type: "command"
 					team_reward: false
 					auto: "disabled"
-					command: "/gamestage add @a end false"
+					command: "/gamestage add @p end false"
 					player_command: false
 				}
 				{
@@ -488,19 +472,18 @@
 					type: "command"
 					team_reward: false
 					auto: "disabled"
-					command: "/gamestage add @a end_dim false"
+					command: "/gamestage add @p end_dim false"
 					player_command: false
 				}
 			]
 		}
 		{
-			title: "Jorney age"
+			title: "Journey age"
 			disable_toast: true
 			x: 0.5d
 			y: 4.0d
 			hide_dependency_lines: true
 			dependencies: [
-				"2D403DC96BE005A7"
 				"660249FC715843B9"
 			]
 			hide: true
@@ -515,7 +498,7 @@
 				type: "command"
 				team_reward: false
 				auto: "disabled"
-				command: "/gamestage add @a journey"
+				command: "/gamestage add @p journey false"
 				player_command: false
 			}]
 		}
@@ -526,7 +509,6 @@
 			y: 1.0d
 			hide_dependency_lines: true
 			dependencies: [
-				"2D403DC96BE005A7"
 				"03F28A68FDB6A5B1"
 			]
 			hide: true
@@ -542,7 +524,7 @@
 					type: "command"
 					team_reward: false
 					auto: "disabled"
-					command: "/gamestage add @a materialis false"
+					command: "/gamestage add @p materialis false"
 					player_command: false
 				}
 				{
@@ -550,7 +532,7 @@
 					type: "command"
 					team_reward: false
 					auto: "disabled"
-					command: "/gamestage add @a taiga false"
+					command: "/gamestage add @p taiga false"
 					player_command: false
 				}
 			]

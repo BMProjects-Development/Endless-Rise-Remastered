@@ -1033,7 +1033,7 @@
 			rewards: [{
 				id: "41ED3C97247758AA"
 				type: "command"
-				command: "/gamestage add @a industrialforegoing false"
+				command: "/gamestage add @p industrialforegoing false"
 				player_command: false
 			}]
 		}
@@ -1380,7 +1380,7 @@
 			rewards: [{
 				id: "2FA433E6D8261C90"
 				type: "command"
-				command: "/gamestage add @a appliedenergistics2 false"
+				command: "/gamestage add @p appliedenergistics2 false"
 				player_command: false
 			}]
 		}

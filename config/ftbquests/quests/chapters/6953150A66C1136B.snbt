@@ -498,7 +498,7 @@
 			rewards: [{
 				id: "5F56D3082D51EFF5"
 				type: "command"
-				command: "/gamestage add @a mekanism false"
+				command: "/gamestage add @p mekanism false"
 				player_command: false
 			}]
 		}

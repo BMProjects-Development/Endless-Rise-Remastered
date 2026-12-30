@@ -1081,7 +1081,7 @@
 			rewards: [{
 				id: "6775739D13A89815"
 				type: "command"
-				command: "/gamestage add @a pneumaticcraft false"
+				command: "/gamestage add @p pneumaticcraft false"
 				player_command: false
 			}]
 		}
@@ -1219,7 +1219,7 @@
 			rewards: [{
 				id: "217C96A344CBF870"
 				type: "command"
-				command: "/gamestage add @a journey"
+				command: "/gamestage add @p journey false"
 				player_command: false
 			}]
 		}
